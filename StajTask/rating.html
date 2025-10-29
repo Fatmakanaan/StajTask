@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yorum ve Değerlendirme</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div>
+        <header class="hamburger-header">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+            <nav class="menu">
+                <ul class="menu-list">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="quickorder.html">Sepetim</a></li>
+                    <li><a href="rating.html">Yorum & Değerlendirme</a></li>
+                    <li><a href="branches.html">Şubelerimiz</a></li>
+                    <li><a href="#iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="nav-logo">
+              <a href="index.html">
+                <img src="images/logok.png" alt="Logo" />
+              </a>
+            </div>
+        </header>
+    </div>
+
+  
+   <section class="review-section">
+      <h2> ☕︎ BEANERA</h2>
+
+      <div class="average-rating">
+        <div class="stars" id="averageStars">
+          ⭐⭐⭐⭐☆
+        </div>
+        <p id="averageScore">(4.2 / 5)</p>
+      </div>
+   </section>
+
+<section class="review-section">
+  <h2>Müşteri Yorumları</h2>
+
+
+  <div class="review-list">
+    <div class="review-card">
+      <p class="review-stars">⭐⭐⭐⭐⭐</p>
+      <p class="review-text">Harika lezzetler, hızlı servis. Çok memnun kaldım!</p>
+      <p class="review-name">– Ayşe K.</p>
+    </div>
+    <div class="review-card">
+      <p class="review-stars">⭐⭐⭐⭐</p>
+      <p class="review-text">Kahveler çok güzel ama biraz daha sıcak olabilirdi.</p>
+      <p class="review-name">– Mehmet D.</p>
+    </div>
+  </div>
+
+  <div class="add-review">
+    <h3>Yorumunuzu Bırakın</h3>
+    <form>
+      <label for="name">Adınız:</label>
+      <input type="text" id="name" placeholder="Adınızı girin" required />
+
+      <label for="stars">Puan:</label>
+      <select id="stars" required>
+        <option value="5">5 Yıldız</option>
+        <option value="4">4 Yıldız</option>
+        <option value="3">3 Yıldız</option>
+        <option value="2">2 Yıldız</option>
+        <option value="1">1 Yıldız</option>
+      </select>
+
+      <label for="comment">Yorum:</label>
+      <textarea id="comment" rows="4" placeholder="Yorumunuzu yazın..." required></textarea>
+
+      <button type="submit">Gönder</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer" id="iletisim">
+            <p>Bize Ulaşın</p>
+            <div class="social-icons">
+                <a href="www.facebook.com"><img src="images/facebook.png" alt="Facebook"></a>
+                <a href="www.intagram.com"><img src="images/instagram.png" alt="Instagram"></a>
+                <a href="www.twitter.com"><img src="images/twitter.png" alt="Twitter"></a>
+                <a href="www.gmail.com"><img src="images/gmail.png" alt="gmail"></a>
+                <a href="www.tiktok.com"><img src="images/tiktok.png" alt="Tiktok"></a>
+            </div>
+</footer>
+
+</body>
+</html>

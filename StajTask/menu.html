@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>İçecek Menüsü</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div>
+        <header class="hamburger-header">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+            <nav class="menu">
+                <ul class="menu-list">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="quickorder.html">Sepetim</a></li>
+                    <li><a href="rating.html">Yorum & Değerlendirme</a></li>
+                    <li><a href="branches.html">Şubelerimiz</a></li>
+                    <li><a href="#iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="nav-logo">
+              <a href="index.html">
+                <img src="images/logok.png" alt="Logo" />
+              </a>
+            </div>
+        </header>
+    </div>
+
+<section class="menu-section">
+  <h2>İÇECEK MENÜSÜ</h2>
+
+  <div class="category-cards">
+    <div class="category-card" onclick="showSubMenu('caylar')">
+      <img src="images/caylar.jpg" alt="Çaylar">
+      <h3>Çaylar</h3>
+    </div>
+    <div class="category-card" onclick="showSubMenu('kahveler')">
+      <img src="images/kahveler.jpg" alt="Kahveler">
+      <h3>Kahveler</h3>
+    </div>
+    <div class="category-card" onclick="showSubMenu('soguk')">
+      <img src="images/soguk.jpg" alt="Soğuk İçecekler">
+      <h3>Soğuk İçecekler</h3>
+    </div>
+    <div class="category-card" onclick="showSubMenu('meyve')">
+      <img src="images/meyve.png" alt="Meyve Suları">
+      <h3>Meyve Suları</h3>
+    </div>
+  </div>
+
+  <div class="subcategory-section">
+
+    <div class="subcategory-cards hidden" id="caylar">
+       <div class="drink-card">
+        <img src="images/matcha.jpg">
+        <p class="drink-name">Matcha</p>
+        <p class="price">120₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/demlicay.jpg">
+        <p class="drink-name">Demli Çay</p>
+        <p class="price">20₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/acıkcay.jpg">
+        <p class="drink-name">Açık Çay</p>
+        <p class="price">18₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/yesilcay.jpg">
+        <p class="drink-name">Yeşil Çay</p>
+        <p class="price">25₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/kusburnu.jpg">
+        <p class="drink-name">Kuşburnu</p>
+        <p class="price">24₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/elma.jpg">
+        <p class="drink-name">Elma Çayı</p>
+        <p class="price">24₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/nane.jpg">
+        <p class="drink-name">Nane Limon</p>
+        <p class="price">23₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/papatya.jpg">
+        <p class="drink-name">Papatya</p>
+        <p class="price">26₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+    </div>
+
+  
+    <div class="subcategory-cards hidden" id="kahveler">
+      <div class="drink-card">
+        <img src="images/turkkahvesi.jpg">
+        <p class="drink-name">Türk Kahvesi</p>
+        <p class="price">30₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/espresso.jpg">
+        <p class="drink-name">Espresso</p>
+        <p class="price">35₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/latte.png">
+        <p class="drink-name">Latte</p>
+        <p class="price">38₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/cappuccino.jpg">
+        <p class="drink-name">Cappuccino</p>
+        <p class="price">37₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/americano.jpg">
+        <p class="drink-name">Americano</p>
+        <p class="price">36₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/mocha.jpg">
+        <p class="drink-name">Mocha</p>
+        <p class="price">39₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/filtrekahve.jpg">
+        <p class="drink-name">Filtre Kahve</p>
+        <p class="price">34₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+    </div>
+
+
+    <div class="subcategory-cards hidden" id="soguk">
+      <div class="drink-card">
+        <img src="images/limonata.jpg">
+        <p class="drink-name">Limonata</p>
+        <p class="price">28₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+     <div class="drink-card">
+        <img src="images/coldbrew.jpg">
+        <p class="drink-name">Cold Brew</p>
+        <p class="price">38₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+     </div>
+      <div class="drink-card">
+        <img src="images/milkshake.jpg">
+        <p class="drink-name">Milkshake</p>
+        <p class="price">34₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/smoothie.jpg">
+        <p class="drink-name">Smoothie</p>
+        <p class="price">36₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+    </div>
+
+  
+    <div class="subcategory-cards hidden" id="meyve">
+      <div class="drink-card">
+        <img src="images/portakal.jpg">
+        <p class="drink-name">Portakal Suyu</p>
+        <p class="price">30₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/seftali.jpg">
+        <p class="drink-name">Şeftali Suyu</p>
+        <p class="price">30₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/visne.jpg">
+        <p class="drink-name">Vişne Suyu</p>
+        <p class="price">30₺</p>
+        <a href="odeme.html"><button class="order-btn">Sipariş Ver</button></a>
+      </div>
+      <div class="drink-card">
+        <img src="images/karisik.jpg">
+        <p class="drink-name">Karışık Suyu</p>
+        <p class="price">30₺</p>
+        <a href="quickorder.html"><button class="order-btn">Sipariş Ver</button></a> 
+      </div>
+    </div>
+</div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  function showSubMenu(id) {
+    document.querySelectorAll('.subcategory-cards').forEach(section => {
+      section.classList.add('hidden');
+    });
+    document.getElementById(id).classList.remove('hidden');
+  }
+</script>
+
+<footer class="footer" id="iletisim">
+            <p>Bize Ulaşın</p>
+            <div class="social-icons">
+                <a href="www.facebook.com"><img src="images/facebook.png" alt="Facebook"></a>
+                <a href="www.intagram.com"><img src="images/instagram.png" alt="Instagram"></a>
+                <a href="www.twitter.com"><img src="images/twitter.png" alt="Twitter"></a>
+                <a href="www.gmail.com"><img src="images/gmail.png" alt="gmail"></a>
+                <a href="www.tiktok.com"><img src="images/tiktok.png" alt="Tiktok"></a>
+            </div>
+</footer>
+
+</body>
+</html>

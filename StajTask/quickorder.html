@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sipariş ve Ödeme</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div>
+        <header class="hamburger-header">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+            <nav class="menu">
+                <ul class="menu-list">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="quickorder.html">Sepetim</a></li>
+                    <li><a href="rating.html">Yorum & Değerlendirme</a></li>
+                    <li><a href="branches.html">Şubelerimiz</a></li>
+                    <li><a href="#iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="nav-logo">
+              <a href="index.html">
+                <img src="images/logok.png" alt="Logo" />
+              </a>
+            </div>
+        </header>
+    </div>
+
+<section class="order-section">
+  <h2>Sipariş Sepeti</h2>
+
+  <div class="order-card">
+        <img src="images/cappuccino.jpg" class="product-img" alt="Ürün" />
+        <div class="order-info">
+        <p class="product-name">Cappuccino</p>
+        <label>Boyut:</label>
+        <select disabled>
+            <option selected>Orta - 35₺</option>
+        </select>
+        <p class="fiyat">Toplam: <strong>35₺</strong></p>
+
+        <h3>Ödeme Seçenekleri</h3>
+
+        <label class="payment-option">
+            <input type="radio" name="odeme" />
+            <button type="button">Kapıda Nakit</button>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="odeme" />
+            <button type="button">Kapıda Kart</button>
+        </label>
+
+        <label class="payment-option">
+            <input type="radio" name="odeme" />
+            <a href="#odeme-formu">
+            <button type="button">Kredi Kartı</button>
+            </a>
+        </label>
+        </div>
+    </div>
+    </section>
+
+    <section class="kargo-bilgileri">
+    <h2>Kargo Bilgileri</h2>
+
+    <form class="kargo-formu">
+        <label for="ad">Ad Soyad:</label>
+        <input type="text" id="ad" name="ad" placeholder="Adınızı girin" required>
+
+        <label for="telefon">Telefon:</label>
+        <input type="tel" id="telefon" name="telefon" placeholder="05xx xxx xx xx" required>
+
+        <label for="adres">Teslimat Adresi:</label>
+        <textarea id="adres" name="adres" rows="3" placeholder="Açık adresinizi girin..." required></textarea>
+    </form>
+    </section>
+
+    <section id="odeme-formu" class="payment-form">
+    <h2>Ödeme Bilgileri</h2>
+
+    <form>
+        <label for="kartisim">Kart Üzerindeki İsim:</label>
+        <input type="text" id="kartisim" placeholder="Ad Soyad" required>
+
+        <label for="kartno">Kart Numarası:</label>
+        <input type="text" id="kartno" placeholder="•••• •••• •••• ••••" required>
+
+        <div class="card-row">
+            <div>
+                <label for="skt">Son Kullanma:</label>
+                <input type="text" id="skt" placeholder="AA/YY" required>
+            </div>
+            <div>
+                <label for="cvv">CVV:</label>
+                <input type="password" id="cvv" placeholder="•••" required>
+            </div>
+        </div>
+        <button class="submit-btn">Ödemeyi Tamamla</button>
+    </form>
+</section>
+
+</body>
+</html>
